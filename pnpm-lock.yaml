@@ -1,113 +1,149 @@
 lockfileVersion: 5.4
 
 specifiers:
-  '@types/node': ^22.18.1
+  '@types/node': ^22.0.0
   '@vercel/ncc': ^0.38.0
-  algoliasearch: ^4.14.2
+  algoliasearch: ^5.0.0
   parcel: ^2.7.0
   ts-node: ^10.9.1
-  typescript: ^5.9.2
+  typescript: ^5.0.0
 
 dependencies:
   '@vercel/ncc': 0.38.3
-  algoliasearch: 4.14.2
+  algoliasearch: 5.68.0
   typescript: 5.9.2
 
 devDependencies:
   '@types/node': 22.18.1
   parcel: 2.7.0
-  ts-node: 10.9.1_fsllo2wddfuwk2kxzbvr67otdq
+  ts-node: 10.9.1_risekfks4wsxydooldtuchtvym
 
 packages:
 
-  /@algolia/cache-browser-local-storage/4.14.2:
-    resolution: {integrity: sha512-FRweBkK/ywO+GKYfAWbrepewQsPTIEirhi1BdykX9mxvBPtGNKccYAxvGdDCumU1jL4r3cayio4psfzKMejBlA==}
+  /@algolia/abtesting/1.34.0:
+    resolution: {integrity: sha512-WAYJ70l3zp5G/GOcvQIMcCehLrFmMP6v3D2lbf+Ha28ZfWw/c9CwovW8HHiS3dSdEbTVRwNmkB+ZJzqEvAWkNA==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/cache-common': 4.14.2
+      '@algolia/client-common': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
-  /@algolia/cache-common/4.14.2:
-    resolution: {integrity: sha512-SbvAlG9VqNanCErr44q6lEKD2qoK4XtFNx9Qn8FK26ePCI8I9yU7pYB+eM/cZdS9SzQCRJBbHUumVr4bsQ4uxg==}
-    dev: false
-
-  /@algolia/cache-in-memory/4.14.2:
-    resolution: {integrity: sha512-HrOukWoop9XB/VFojPv1R5SVXowgI56T9pmezd/djh2JnVN/vXswhXV51RKy4nCpqxyHt/aGFSq2qkDvj6KiuQ==}
+  /@algolia/client-abtesting/5.68.0:
+    resolution: {integrity: sha512-NeqC+pnImECl5G0pJ4K1Ya61ALl5eBbvBnmn4S3QPUJrmY2VRYlTSYQ0oEw7Z/iuaNi14beRVBcabDe8qzZd+A==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/cache-common': 4.14.2
+      '@algolia/client-common': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
-  /@algolia/client-account/4.14.2:
-    resolution: {integrity: sha512-WHtriQqGyibbb/Rx71YY43T0cXqyelEU0lB2QMBRXvD2X0iyeGl4qMxocgEIcbHyK7uqE7hKgjT8aBrHqhgc1w==}
+  /@algolia/client-analytics/5.68.0:
+    resolution: {integrity: sha512-LARj4Xpp4yhsVmIeWvCKLnaGQawrid4xrTDtIPk1HV8pmq3R7U4uwaUuTU5awcaUJ0u7vF23RyV3gxn2om5NzQ==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/client-common': 4.14.2
-      '@algolia/client-search': 4.14.2
-      '@algolia/transporter': 4.14.2
+      '@algolia/client-common': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
-  /@algolia/client-analytics/4.14.2:
-    resolution: {integrity: sha512-yBvBv2mw+HX5a+aeR0dkvUbFZsiC4FKSnfqk9rrfX+QrlNOKEhCG0tJzjiOggRW4EcNqRmaTULIYvIzQVL2KYQ==}
+  /@algolia/client-common/5.68.0:
+    resolution: {integrity: sha512-VtowrtGGnEG4xRQ/qPvNBmBJBNHq4GIHW4nwWBEylcCiiX5bBfy+Mp38DMYcEeCpW146FUPibGhla1UXRTAZkQ==}
+    engines: {node: '>= 14.0.0'}
+    dev: false
+
+  /@algolia/client-insights/5.68.0:
+    resolution: {integrity: sha512-0GPZBwC/iWFFYXbE22SzIvUMdwYgN6k4aIGQoF6lLlD+m73TnvTDZPEuwgdqsFkAMN+e/3vNsZeuRzGarjHq8Q==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/client-common': 4.14.2
-      '@algolia/client-search': 4.14.2
-      '@algolia/requester-common': 4.14.2
-      '@algolia/transporter': 4.14.2
+      '@algolia/client-common': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
-  /@algolia/client-common/4.14.2:
-    resolution: {integrity: sha512-43o4fslNLcktgtDMVaT5XwlzsDPzlqvqesRi4MjQz2x4/Sxm7zYg5LRYFol1BIhG6EwxKvSUq8HcC/KxJu3J0Q==}
+  /@algolia/client-personalization/5.68.0:
+    resolution: {integrity: sha512-fe1BECr0+jE27mVu24KLsFkF5+WgS2hm1pzyHQiabaSUOiYs7ternWPGFbgnk6e6vND5WJ2LxL8cPPrSCHKvtQ==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/requester-common': 4.14.2
-      '@algolia/transporter': 4.14.2
+      '@algolia/client-common': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
-  /@algolia/client-personalization/4.14.2:
-    resolution: {integrity: sha512-ACCoLi0cL8CBZ1W/2juehSltrw2iqsQBnfiu/Rbl9W2yE6o2ZUb97+sqN/jBqYNQBS+o0ekTMKNkQjHHAcEXNw==}
+  /@algolia/client-query-suggestions/5.68.0:
+    resolution: {integrity: sha512-tt4YBB9MgqHSfYiID6Baxa51f50iQNG9ryMdAa6BxCMHA4+s3sgi/KVJM5UeEuF1aubtM3XwhB0lY9zPo9kuVw==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/client-common': 4.14.2
-      '@algolia/requester-common': 4.14.2
-      '@algolia/transporter': 4.14.2
+      '@algolia/client-common': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
-  /@algolia/client-search/4.14.2:
-    resolution: {integrity: sha512-L5zScdOmcZ6NGiVbLKTvP02UbxZ0njd5Vq9nJAmPFtjffUSOGEp11BmD2oMJ5QvARgx2XbX4KzTTNS5ECYIMWw==}
+  /@algolia/client-search/5.68.0:
+    resolution: {integrity: sha512-uJ2kfSIGW2PpWiWpC4qd5n8FUVtWvJRt/GlJD9z3Wz4WLDVA7Xr1wopQgBLDaMRBZZ8jTkrUKj2qbIKEjbsvVA==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/client-common': 4.14.2
-      '@algolia/requester-common': 4.14.2
-      '@algolia/transporter': 4.14.2
+      '@algolia/client-common': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
-  /@algolia/logger-common/4.14.2:
-    resolution: {integrity: sha512-/JGlYvdV++IcMHBnVFsqEisTiOeEr6cUJtpjz8zc0A9c31JrtLm318Njc72p14Pnkw3A/5lHHh+QxpJ6WFTmsA==}
-    dev: false
-
-  /@algolia/logger-console/4.14.2:
-    resolution: {integrity: sha512-8S2PlpdshbkwlLCSAB5f8c91xyc84VM9Ar9EdfE9UmX+NrKNYnWR1maXXVDQQoto07G1Ol/tYFnFVhUZq0xV/g==}
+  /@algolia/ingestion/1.68.0:
+    resolution: {integrity: sha512-xPJ2Mfpix7o7JDE3DqM0b1CSNUsugbzAA3Oh9tuWFAZXdczr1J+7+LQ6rmDMBXDtmcnDJ53OoCC0eTo/uApcug==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/logger-common': 4.14.2
+      '@algolia/client-common': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
-  /@algolia/requester-browser-xhr/4.14.2:
-    resolution: {integrity: sha512-CEh//xYz/WfxHFh7pcMjQNWgpl4wFB85lUMRyVwaDPibNzQRVcV33YS+63fShFWc2+42YEipFGH2iPzlpszmDw==}
+  /@algolia/monitoring/1.68.0:
+    resolution: {integrity: sha512-W1XpDAzOa7E7qQkFVf0JGLjW1VzMJgT2N30oB1O47jIvS0kbsW9wYrChW2R9HowIPRJolNFKWW+pQRnsw6Kufg==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/requester-common': 4.14.2
+      '@algolia/client-common': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
-  /@algolia/requester-common/4.14.2:
-    resolution: {integrity: sha512-73YQsBOKa5fvVV3My7iZHu1sUqmjjfs9TteFWwPwDmnad7T0VTCopttcsM3OjLxZFtBnX61Xxl2T2gmG2O4ehg==}
-    dev: false
-
-  /@algolia/requester-node-http/4.14.2:
-    resolution: {integrity: sha512-oDbb02kd1o5GTEld4pETlPZLY0e+gOSWjWMJHWTgDXbv9rm/o2cF7japO6Vj1ENnrqWvLBmW1OzV9g6FUFhFXg==}
+  /@algolia/recommend/5.68.0:
+    resolution: {integrity: sha512-GMDmnPinErpETS1Hfi0/RyM6Cfuh3B+g0VSXV1F5zkVtmML6DVdndIZs3nD8XlSXgsIi4YTu/WCw/Svhw+a6lA==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/requester-common': 4.14.2
+      '@algolia/client-common': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
-  /@algolia/transporter/4.14.2:
-    resolution: {integrity: sha512-t89dfQb2T9MFQHidjHcfhh6iGMNwvuKUvojAj+JsrHAGbuSy7yE4BylhLX6R0Q1xYRoC4Vvv+O5qIw/LdnQfsQ==}
+  /@algolia/requester-browser-xhr/5.68.0:
+    resolution: {integrity: sha512-X3OgUn/nE/lI6he139mDN3qhTb/o/NB3y5Iw551h2v89AI9NKuFwMq6PB9SlUtpHxCRY/uHW9cVh02BUxetCig==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/cache-common': 4.14.2
-      '@algolia/logger-common': 4.14.2
-      '@algolia/requester-common': 4.14.2
+      '@algolia/client-common': 5.68.0
+    dev: false
+
+  /@algolia/requester-fetch/5.68.0:
+    resolution: {integrity: sha512-5unSrtKT4Nm4eYAOhb0LHIjbIxscQcu/bLwuZXHj1zi3tP3PqGDnCeJK1Es6Xpl5awf/j5EZEU5LxP7aXenIVA==}
+    engines: {node: '>= 14.0.0'}
+    dependencies:
+      '@algolia/client-common': 5.68.0
+    dev: false
+
+  /@algolia/requester-node-http/5.68.0:
+    resolution: {integrity: sha512-snOYQEV3H6J0CRcrIFXwMeDs+KhlCV8zBAW4bcupCE+JpxqaOE6OhGPQP4Q+xUH3sv7Gv5ZfMnJR0bfmmAtgrA==}
+    engines: {node: '>= 14.0.0'}
+    dependencies:
+      '@algolia/client-common': 5.68.0
     dev: false
 
   /@babel/code-frame/7.18.6:
@@ -1029,23 +1065,24 @@ packages:
     hasBin: true
     dev: true
 
-  /algoliasearch/4.14.2:
-    resolution: {integrity: sha512-ngbEQonGEmf8dyEh5f+uOIihv4176dgbuOZspiuhmTTBRBuzWu3KCGHre6uHj5YyuC7pNvQGzB6ZNJyZi0z+Sg==}
+  /algoliasearch/5.68.0:
+    resolution: {integrity: sha512-a+yQLFThLYFkd+VWw8q4Itwk0lIKAaKnAstgow2ogWwtOa9JR0qQP4xMD63aln0Mt4TkntveiGZuYR66ycNfzg==}
+    engines: {node: '>= 14.0.0'}
     dependencies:
-      '@algolia/cache-browser-local-storage': 4.14.2
-      '@algolia/cache-common': 4.14.2
-      '@algolia/cache-in-memory': 4.14.2
-      '@algolia/client-account': 4.14.2
-      '@algolia/client-analytics': 4.14.2
-      '@algolia/client-common': 4.14.2
-      '@algolia/client-personalization': 4.14.2
-      '@algolia/client-search': 4.14.2
-      '@algolia/logger-common': 4.14.2
-      '@algolia/logger-console': 4.14.2
-      '@algolia/requester-browser-xhr': 4.14.2
-      '@algolia/requester-common': 4.14.2
-      '@algolia/requester-node-http': 4.14.2
-      '@algolia/transporter': 4.14.2
+      '@algolia/abtesting': 1.34.0
+      '@algolia/client-abtesting': 5.68.0
+      '@algolia/client-analytics': 5.68.0
+      '@algolia/client-common': 5.68.0
+      '@algolia/client-insights': 5.68.0
+      '@algolia/client-personalization': 5.68.0
+      '@algolia/client-query-suggestions': 5.68.0
+      '@algolia/client-search': 5.68.0
+      '@algolia/ingestion': 1.68.0
+      '@algolia/monitoring': 1.68.0
+      '@algolia/recommend': 5.68.0
+      '@algolia/requester-browser-xhr': 5.68.0
+      '@algolia/requester-fetch': 5.68.0
+      '@algolia/requester-node-http': 5.68.0
     dev: false
 
   /ansi-styles/3.2.1:
@@ -1733,7 +1770,7 @@ packages:
     resolution: {integrity: sha512-qsdtZH+vMoCARQtyod4imc2nIJwg9Cc7lPRrw9CzF8ZKR0khdr8+2nX80PBhET3tcyTtJDxAffGh2rXH4tyU8A==}
     dev: true
 
-  /ts-node/10.9.1_fsllo2wddfuwk2kxzbvr67otdq:
+  /ts-node/10.9.1_risekfks4wsxydooldtuchtvym:
     resolution: {integrity: sha512-NtVysVPkxxrwFGUUxGYhfux8k78pQB3JqYBXlLRZgdGUqTO5wU/UyHop5p70iEbGhB7q5KmiZiU0Y3KlJrScEw==}
     hasBin: true
     peerDependencies:
